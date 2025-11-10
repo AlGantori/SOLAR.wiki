@@ -3,6 +3,10 @@
 - https://www.amazon.com/dp/B0F91B3NLN
 
 ***
+<img alt="image" src="https://github.com/user-attachments/assets/29f93962-fa44-428b-8a41-d33c394f265d" />
+- https://www.amazon.com/FOXWELL-Bluetooth-Tracking-Consumption-Capacity/dp/B0F8HV7Q8K
+
+***
 <img alt="image" src="https://github.com/user-attachments/assets/0b6c6ca3-36bf-47ab-873d-45d87d2171a0" />
 - https://www.amazon.com/ANCEL-Transmission-Temperature-Monitoring-Motocycle/dp/B0DGQH5S1H
 
