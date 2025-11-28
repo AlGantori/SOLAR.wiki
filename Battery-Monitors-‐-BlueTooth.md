@@ -1,7 +1,4 @@
-***
-![image](https://user-images.githubusercontent.com/11699920/200464675-0c78b0e3-1c1d-4568-b962-75b1353b0ad7.png) 
 
-- https://www.amazon.com/dp/B09P89QV4R
 - https://www.youtube.com/watch?v=cS9wnt4_12E
 
 ***
